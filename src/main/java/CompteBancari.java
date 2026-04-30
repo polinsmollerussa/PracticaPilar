@@ -26,7 +26,7 @@ public class CompteBancari {
         }
         
         System.out.println("Ingrés iniciat");
-        saldo += quantitat;
+        saldo -= quantitat;
         System.out.println("S'ha ingressat " + quantitat);
         System.out.println("Saldo actual " + saldo);
         imprimirEstatSaldo();
